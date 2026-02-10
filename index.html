@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AWS Cost Optimization | DevOps Portfolio</title>
+  <meta name="description" content="AWS Cost Optimization & Monitoring project using Python, CloudWatch, IAM Roles, and GitHub best practices." />
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; background: #0f172a; color: #e5e7eb; }
+    header { padding: 40px; text-align: center; background: #020617; }
+    header h1 { margin: 0; font-size: 2.5rem; }
+    header p { color: #94a3b8; }
+    section { padding: 40px; max-width: 1000px; margin: auto; }
+    h2 { color: #38bdf8; }
+    .card { background: #020617; padding: 20px; border-radius: 12px; margin-bottom: 20px; }
+    ul { line-height: 1.8; }
+    code { background: #020617; padding: 6px 10px; border-radius: 6px; color: #22d3ee; }
+    footer { text-align: center; padding: 20px; background: #020617; color: #64748b; }
+    a { color: #38bdf8; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>AWS Cost Optimization & Monitoring</h1>
+  <p>DevOps Portfolio Project | Python • AWS • CloudWatch • IAM</p>
+</header>
+
+<section>
+  <h2>📌 Project Overview</h2>
+  <div class="card">
+    <p>This project demonstrates a real-world DevOps solution to monitor EC2 resource usage and reduce AWS costs using automation, monitoring, and security best practices.</p>
+  </div>
+</section>
+
+<section>
+  <h2>🏗️ Architecture</h2>
+  <div class="card">
+    <ul>
+      <li>EC2 Instance (Ubuntu)</li>
+      <li>IAM Role (No Access Keys)</li>
+      <li>Python Automation Scripts</li>
+      <li>CloudWatch Metrics & Alarms</li>
+      <li>SNS Notifications</li>
+      <li>GitHub (Public, Secure Repo)</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>⚙️ Key Features</h2>
+  <div class="card">
+    <ul>
+      <li>Automated EC2 Start/Stop using Python (boto3)</li>
+      <li>System health monitoring (CPU & Memory)</li>
+      <li>CloudWatch alarms for high CPU utilization</li>
+      <li>Zero hardcoded credentials (IAM Roles)</li>
+      <li>Production-grade .gitignore and security hygiene</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>🧪 Sample Code</h2>
+  <div class="card">
+    <pre><code>import boto3
+
+client = boto3.client('ec2')
+client.stop_instances(InstanceIds=['i-xxxxxxxx'])</code></pre>
+  </div>
+</section>
+
+<section>
+  <h2>🔐 Security Best Practices</h2>
+  <div class="card">
+    <ul>
+      <li>No AWS credentials stored in code or GitHub</li>
+      <li>IAM Role-based authentication</li>
+      <li>Secret scanning enabled on GitHub</li>
+      <li>venv/, .aws/, and .env ignored via .gitignore</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>📂 GitHub Repository</h2>
+  <div class="card">
+    <p>
+      👉 <a href="https://github.com/VickyCloud17/aws-cost-optimization-monitoring" target="_blank">
+      View Source Code on GitHub</a>
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>🎯 What I Learned</h2>
+  <div class="card">
+    <ul>
+      <li>Real-world AWS cost control techniques</li>
+      <li>Secure cloud automation without credentials</li>
+      <li>Monitoring, alerting, and incident prevention</li>
+      <li>Industry-grade GitHub practices</li>
+    </ul>
+  </div>
+</section>
+
+<footer>
+  <p>Built by Vikrant | DevOps Engineer</p>
+</footer>
+
+</body>
+</html>
